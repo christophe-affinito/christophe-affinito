@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Christophe 👋
 
-<!--
-**christophe-affinito/christophe-affinito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical engineering student at the **University of New Brunswick (UNB)**.
 
-Here are some ideas to get you started:
+- 🏎️ **Vehicle Controls Developer**, UNB Formula Racing (Formula SAE Electric): working on the vehicle control unit (VCU) with Simulink and CAN
+- ⚡ Interested in **energy, transportation, and controls**
+- 🌍 Bilingual **French and English**; also speak Italian and learning Spanish
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working on
+- A write-up of my FSAE VCU work: CAN message echo and accelerator pedal (APPS) implausibility checks
+
+### Find me
+[LinkedIn](https://www.linkedin.com/in/christophe-affinito-ee)
